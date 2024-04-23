@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_Theme"></a> Class Theme
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 The theme to use for styling the document.
@@ -12,7 +12,7 @@ public abstract class Theme
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[Theme](Markdown2Pdf.Options.Theme.md)
+[Theme](Markdown2Pdf.Options.Theme)
 
 #### Inherited Members
 
@@ -44,7 +44,7 @@ public static Theme Github { get; }
 
 #### Property Value
 
- [Theme](Markdown2Pdf.Options.Theme.md)
+ [Theme](Markdown2Pdf.Options.Theme)
 
 #### Remarks
 
@@ -61,7 +61,7 @@ public static Theme Latex { get; }
 
 #### Property Value
 
- [Theme](Markdown2Pdf.Options.Theme.md)
+ [Theme](Markdown2Pdf.Options.Theme)
 
 #### Remarks
 
@@ -78,7 +78,7 @@ public static Theme None { get; }
 
 #### Property Value
 
- [Theme](Markdown2Pdf.Options.Theme.md)
+ [Theme](Markdown2Pdf.Options.Theme)
 
 ## Methods
 
@@ -98,7 +98,8 @@ Path to the css containing the styles.
 
 #### Returns
 
- [Theme](Markdown2Pdf.Options.Theme.md)
+ [Theme](Markdown2Pdf.Options.Theme)
 
 The generated PredefinedTheme
+
 

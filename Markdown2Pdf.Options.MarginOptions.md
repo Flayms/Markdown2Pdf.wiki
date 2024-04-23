@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_MarginOptions"></a> Class MarginOptions
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 Margin values with units.
@@ -12,7 +12,7 @@ public class MarginOptions
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[MarginOptions](Markdown2Pdf.Options.MarginOptions.md)
+[MarginOptions](Markdown2Pdf.Options.MarginOptions)
 
 #### Inherited Members
 
@@ -73,4 +73,5 @@ public string? Top { get; set; }
 #### Property Value
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
 

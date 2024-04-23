@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_Markdown2PdfOptions"></a> Class Markdown2PdfOptions
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 All the options for the conversion.
@@ -12,7 +12,7 @@ public class Markdown2PdfOptions
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[Markdown2PdfOptions](Markdown2Pdf.Options.Markdown2PdfOptions.md)
+[Markdown2PdfOptions](Markdown2Pdf.Options.Markdown2PdfOptions)
 
 #### Inherited Members
 
@@ -56,7 +56,7 @@ public CodeHighlightTheme CodeHighlightTheme { get; set; }
 
 #### Property Value
 
- [CodeHighlightTheme](Markdown2Pdf.Options.CodeHighlightTheme.md)
+ [CodeHighlightTheme](Markdown2Pdf.Options.CodeHighlightTheme)
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_CustomHeadContent"></a> CustomHeadContent
 
@@ -165,7 +165,7 @@ public MarginOptions? MarginOptions { get; set; }
 
 #### Property Value
 
- [MarginOptions](Markdown2Pdf.Options.MarginOptions.md)?
+ [MarginOptions](Markdown2Pdf.Options.MarginOptions)?
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ModuleOptions"></a> ModuleOptions
 
@@ -177,7 +177,7 @@ public ModuleOptions ModuleOptions { get; set; }
 
 #### Property Value
 
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions.md)
+ [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Scale"></a> Scale
 
@@ -200,7 +200,7 @@ public TableOfContentsOptions? TableOfContents { get; set; }
 
 #### Property Value
 
- [TableOfContentsOptions](Markdown2Pdf.Options.TableOfContentsOptions.md)?
+ [TableOfContentsOptions](Markdown2Pdf.Options.TableOfContentsOptions)?
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Theme"></a> Theme
 
@@ -212,5 +212,6 @@ public Theme Theme { get; set; }
 
 #### Property Value
 
- [Theme](Markdown2Pdf.Options.Theme.md)
+ [Theme](Markdown2Pdf.Options.Theme)
+
 

@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_ModuleLocation"></a> Enum ModuleLocation
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 Provides information from where to load modules.
@@ -28,4 +28,5 @@ Don't load any additional modules.
 Loads the node_modules over remote http-requests.
 
 This option requires an internet connection.
+
 

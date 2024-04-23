@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_TableOfContentsOptions"></a> Class TableOfContentsOptions
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 Options to create a Table of Contents for the PDF, generated from all headers. 
@@ -13,7 +13,7 @@ public class TableOfContentsOptions
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[TableOfContentsOptions](Markdown2Pdf.Options.TableOfContentsOptions.md)
+[TableOfContentsOptions](Markdown2Pdf.Options.TableOfContentsOptions)
 
 #### Inherited Members
 
@@ -57,7 +57,7 @@ public ListStyle ListStyle { get; set; }
 
 #### Property Value
 
- [ListStyle](Markdown2Pdf.Options.ListStyle.md)
+ [ListStyle](Markdown2Pdf.Options.ListStyle)
 
 ### <a id="Markdown2Pdf_Options_TableOfContentsOptions_MaxDepthLevel"></a> MaxDepthLevel
 
@@ -97,9 +97,10 @@ public PageNumberOptions? PageNumberOptions { get; set; }
 
 #### Property Value
 
- [PageNumberOptions](Markdown2Pdf.Options.PageNumberOptions.md)?
+ [PageNumberOptions](Markdown2Pdf.Options.PageNumberOptions)?
 
 #### Remarks
 
 This causes the PDF to be generated twice to calculate the page numbers.
+
 

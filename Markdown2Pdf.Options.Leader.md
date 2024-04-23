@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_Leader"></a> Enum Leader
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 The character to use to lead from the TOC title to the page number.
@@ -32,6 +32,7 @@ No leader.
 `Underline = 2` 
 
 Use an underline for the leader.
+
 
 
 

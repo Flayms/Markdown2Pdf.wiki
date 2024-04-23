@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_PageNumberOptions"></a> Class PageNumberOptions
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 Options for the page numbers in the Table of Contents.
@@ -12,7 +12,7 @@ public class PageNumberOptions
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[PageNumberOptions](Markdown2Pdf.Options.PageNumberOptions.md)
+[PageNumberOptions](Markdown2Pdf.Options.PageNumberOptions)
 
 #### Inherited Members
 
@@ -44,5 +44,6 @@ public Leader TabLeader { get; set; }
 
 #### Property Value
 
- [Leader](Markdown2Pdf.Options.Leader.md)
+ [Leader](Markdown2Pdf.Options.Leader)
+
 

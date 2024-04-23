@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_ListStyle"></a> Enum ListStyle
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 Decides which characters to use before the TOC items.
@@ -32,6 +32,7 @@ Use the current themes default list-style for ordered lists.
 `Unordered = 2` 
 
 Use the current themes default list-style for unordered lists.
+
 
 
 

@@ -2,11 +2,12 @@
 
 ### Namespaces
 
- [Markdown2Pdf.Options](Markdown2Pdf.Options.md)
+ [Markdown2Pdf.Options](Markdown2Pdf.Options)
 
 ### Classes
 
- [Markdown2PdfConverter](Markdown2Pdf.Markdown2PdfConverter.md)
+ [Markdown2PdfConverter](Markdown2Pdf.Markdown2PdfConverter)
 
 Use this to parse markdown to PDF.
+
 

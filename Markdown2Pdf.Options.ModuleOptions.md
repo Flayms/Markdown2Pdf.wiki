@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Options_ModuleOptions"></a> Class ModuleOptions
 
-Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options.md)  
+Namespace: [Markdown2Pdf.Options](Markdown2Pdf.Options)  
 Assembly: Markdown2Pdf.dll  
 
 Options that decide from where to load additional modules.
@@ -12,7 +12,7 @@ public class ModuleOptions
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[ModuleOptions](Markdown2Pdf.Options.ModuleOptions.md)
+[ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
 
 #### Inherited Members
 
@@ -36,7 +36,7 @@ protected ModuleOptions(ModuleLocation moduleLocation)
 
 #### Parameters
 
-`moduleLocation` [ModuleLocation](Markdown2Pdf.Options.ModuleLocation.md)
+`moduleLocation` [ModuleLocation](Markdown2Pdf.Options.ModuleLocation)
 
 Location from where to load the modules.
 
@@ -52,7 +52,7 @@ public ModuleLocation ModuleLocation { get; }
 
 #### Property Value
 
- [ModuleLocation](Markdown2Pdf.Options.ModuleLocation.md)
+ [ModuleLocation](Markdown2Pdf.Options.ModuleLocation)
 
 ### <a id="Markdown2Pdf_Options_ModuleOptions_None"></a> None
 
@@ -64,7 +64,7 @@ public static ModuleOptions None { get; }
 
 #### Property Value
 
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions.md)
+ [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
 
 ### <a id="Markdown2Pdf_Options_ModuleOptions_Remote"></a> Remote
 
@@ -76,7 +76,7 @@ public static ModuleOptions Remote { get; }
 
 #### Property Value
 
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions.md)
+ [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
 
 #### Remarks
 
@@ -100,5 +100,6 @@ The path to the node_module directory.
 
 #### Returns
 
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions.md)
+ [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
+
 

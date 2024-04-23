@@ -1,6 +1,6 @@
 # <a id="Markdown2Pdf_Markdown2PdfConverter"></a> Class Markdown2PdfConverter
 
-Namespace: [Markdown2Pdf](Markdown2Pdf.md)  
+Namespace: [Markdown2Pdf](Markdown2Pdf)  
 Assembly: Markdown2Pdf.dll  
 
 Use this to parse markdown to PDF.
@@ -12,7 +12,7 @@ public class Markdown2PdfConverter
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[Markdown2PdfConverter](Markdown2Pdf.Markdown2PdfConverter.md)
+[Markdown2PdfConverter](Markdown2Pdf.Markdown2PdfConverter)
 
 #### Inherited Members
 
@@ -34,7 +34,7 @@ public Markdown2PdfConverter(Markdown2PdfOptions? options = null)
 
 #### Parameters
 
-`options` [Markdown2PdfOptions](Markdown2Pdf.Options.Markdown2PdfOptions.md)?
+`options` [Markdown2PdfOptions](Markdown2Pdf.Options.Markdown2PdfOptions)?
 
 ## Properties
 
@@ -60,7 +60,7 @@ public Markdown2PdfOptions Options { get; }
 
 #### Property Value
 
- [Markdown2PdfOptions](Markdown2Pdf.Options.Markdown2PdfOptions.md)
+ [Markdown2PdfOptions](Markdown2Pdf.Options.Markdown2PdfOptions)
 
 ### <a id="Markdown2Pdf_Markdown2PdfConverter_OutputFileName"></a> OutputFileName
 
@@ -215,4 +215,5 @@ File path for saving the PDF to.
 #### Returns
 
  [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
 
