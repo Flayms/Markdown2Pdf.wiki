@@ -6,19 +6,9 @@
 
 Margin values with units.
 
- [MarginOptions](Markdown2Pdf.Options.MarginOptions)
-
-Margin values with units.
-
  [Markdown2PdfOptions](Markdown2Pdf.Options.Markdown2PdfOptions)
 
 All the options for the conversion.
-
- [Markdown2PdfOptions](Markdown2Pdf.Options.Markdown2PdfOptions)
-
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
-
-Options that decide from where to load additional modules.
 
  [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
 
@@ -52,8 +42,6 @@ The character to use to lead from the TOC title to the page number.
  [ListStyle](Markdown2Pdf.Options.ListStyle)
 
 Decides which characters to use before the TOC items.
-
- [ModuleLocation](Markdown2Pdf.Options.ModuleLocation)
 
  [ModuleLocation](Markdown2Pdf.Options.ModuleLocation)
 

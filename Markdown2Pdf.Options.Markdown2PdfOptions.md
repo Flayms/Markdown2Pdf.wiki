@@ -38,18 +38,6 @@ public string? ChromePath { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
-### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ChromePath"></a> ChromePath
-
-Path to chrome or chromium executable or self-downloads it if <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.
-
-```csharp
-public string? ChromePath { get; set; }
-```
-
-#### Property Value
-
- [string](https://learn.microsoft.com/dotnet/api/system.string)?
-
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_CodeHighlightTheme"></a> CodeHighlightTheme
 
 The theme to use for highlighting code blocks. Default: Github.
@@ -111,18 +99,6 @@ public string? FooterHtml { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
-### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_FooterUrl"></a> FooterUrl
-
-Path to an html-file to use as the document-footer.
-
-```csharp
-public string? FooterUrl { get; set; }
-```
-
-#### Property Value
-
- [string](https://learn.microsoft.com/dotnet/api/system.string)?
-
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Format"></a> Format
 
 The paper format for the PDF.
@@ -141,18 +117,6 @@ An html string to use as the document-header.
 
 ```csharp
 public string? HeaderHtml { get; set; }
-```
-
-#### Property Value
-
- [string](https://learn.microsoft.com/dotnet/api/system.string)?
-
-### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_HeaderUrl"></a> HeaderUrl
-
-Path to an html-file to use as the document-header.
-
-```csharp
-public string? HeaderUrl { get; set; }
 ```
 
 #### Property Value
@@ -183,18 +147,6 @@ public bool KeepHtml { get; set; }
 
  [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
-### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_KeepHtml"></a> KeepHtml
-
-<a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> if the created html should not be deleted.
-
-```csharp
-public bool KeepHtml { get; set; }
-```
-
-#### Property Value
-
- [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
-
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_MarginOptions"></a> MarginOptions
 
 Css-margins for the sides of the document.
@@ -206,30 +158,6 @@ public MarginOptions? MarginOptions { get; set; }
 #### Property Value
 
  [MarginOptions](Markdown2Pdf.Options.MarginOptions)?
-
-### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_MarginOptions"></a> MarginOptions
-
-Css-margins for the sides of the document.
-
-```csharp
-public MarginOptions? MarginOptions { get; set; }
-```
-
-#### Property Value
-
- [MarginOptions](Markdown2Pdf.Options.MarginOptions)?
-
-### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ModuleOptions"></a> ModuleOptions
-
-Options that decide from where to load additional modules. Default: Remote.
-
-```csharp
-public ModuleOptions ModuleOptions { get; set; }
-```
-
-#### Property Value
-
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ModuleOptions"></a> ModuleOptions
 

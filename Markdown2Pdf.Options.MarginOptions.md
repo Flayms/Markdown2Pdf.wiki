@@ -38,29 +38,9 @@ public string? Bottom { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
-### <a id="Markdown2Pdf_Options_MarginOptions_Bottom"></a> Bottom
-
-```csharp
-public string? Bottom { get; set; }
-```
-
-#### Property Value
-
- [string](https://learn.microsoft.com/dotnet/api/system.string)?
-
 ### <a id="Markdown2Pdf_Options_MarginOptions_Left"></a> Left
 
 Left margin, accepts values labeled with units.
-
-```csharp
-public string? Left { get; set; }
-```
-
-#### Property Value
-
- [string](https://learn.microsoft.com/dotnet/api/system.string)?
-
-### <a id="Markdown2Pdf_Options_MarginOptions_Left"></a> Left
 
 ```csharp
 public string? Left { get; set; }
@@ -82,29 +62,9 @@ public string? Right { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
-### <a id="Markdown2Pdf_Options_MarginOptions_Right"></a> Right
-
-```csharp
-public string? Right { get; set; }
-```
-
-#### Property Value
-
- [string](https://learn.microsoft.com/dotnet/api/system.string)?
-
 ### <a id="Markdown2Pdf_Options_MarginOptions_Top"></a> Top
 
 Top margin, accepts values labeled with units.
-
-```csharp
-public string? Top { get; set; }
-```
-
-#### Property Value
-
- [string](https://learn.microsoft.com/dotnet/api/system.string)?
-
-### <a id="Markdown2Pdf_Options_MarginOptions_Top"></a> Top
 
 ```csharp
 public string? Top { get; set; }

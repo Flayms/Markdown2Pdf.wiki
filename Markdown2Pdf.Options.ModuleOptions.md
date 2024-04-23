@@ -42,18 +42,6 @@ Location from where to load the modules.
 
 ## Properties
 
-### <a id="Markdown2Pdf_Options_ModuleOptions_Global"></a> Global
-
-Loads the node_modules from the systems global npm node_module directory (needs npm installed and in path).
-
-```csharp
-public static ModuleOptions Global { get; }
-```
-
-#### Property Value
-
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
-
 ### <a id="Markdown2Pdf_Options_ModuleOptions_ModuleLocation"></a> ModuleLocation
 
 Provides information from where to load modules.
@@ -65,26 +53,6 @@ public ModuleLocation ModuleLocation { get; }
 #### Property Value
 
  [ModuleLocation](Markdown2Pdf.Options.ModuleLocation)
-
-### <a id="Markdown2Pdf_Options_ModuleOptions_ModuleLocation"></a> ModuleLocation
-
-```csharp
-public ModuleLocation ModuleLocation { get; }
-```
-
-#### Property Value
-
- [ModuleLocation](Markdown2Pdf.Options.ModuleLocation)
-
-### <a id="Markdown2Pdf_Options_ModuleOptions_ModulePath"></a> ModulePath
-
-```csharp
-public string? ModulePath { get; }
-```
-
-#### Property Value
-
- [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
 ### <a id="Markdown2Pdf_Options_ModuleOptions_None"></a> None
 
@@ -114,45 +82,11 @@ public static ModuleOptions Remote { get; }
 
 This option requires an internet connection.
 
-### <a id="Markdown2Pdf_Options_ModuleOptions_Remote"></a> Remote
-
-Loads the node_modules over remote http-requests.
-
-```csharp
-public static ModuleOptions Remote { get; }
-```
-
-#### Property Value
-
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
-
-#### Remarks
-
-This option requires an internet connection.
-
 ## Methods
 
 ### <a id="Markdown2Pdf_Options_ModuleOptions_FromLocalPath_System_String_"></a> FromLocalPath\(string\)
 
 Loads the node_modules from the given (local) npm directory.
-
-```csharp
-public static ModuleOptions FromLocalPath(string modulePath)
-```
-
-#### Parameters
-
-`modulePath` [string](https://learn.microsoft.com/dotnet/api/system.string)
-
-The path to the node_module directory.
-
-#### Returns
-
- [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
-
-### <a id="Markdown2Pdf_Options_ModuleOptions_FromLocalPath_System_String_"></a> FromLocalPath\(string\)
-
-Loads the node_modules from the given (local) path.
 
 ```csharp
 public static ModuleOptions FromLocalPath(string modulePath)
