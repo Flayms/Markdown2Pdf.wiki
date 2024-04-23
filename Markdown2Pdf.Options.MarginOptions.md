@@ -16,28 +16,44 @@ public class MarginOptions
 
 #### Inherited Members
 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
 [object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
 [object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone), 
-[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
-[object.Equals\(object?\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
-[object.Equals\(object?, object?\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
-[object.ReferenceEquals\(object?, object?\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
-[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode)
-
-## Constructors
-
-### <a id="Markdown2Pdf_Options_MarginOptions__ctor"></a> MarginOptions\(\)
-
-```csharp
-public MarginOptions()
-```
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring)
 
 ## Properties
 
 ### <a id="Markdown2Pdf_Options_MarginOptions_Bottom"></a> Bottom
 
+Bottom margin, accepts values labeled with units.
+
 ```csharp
 public string? Bottom { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
+### <a id="Markdown2Pdf_Options_MarginOptions_Bottom"></a> Bottom
+
+```csharp
+public string? Bottom { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
+### <a id="Markdown2Pdf_Options_MarginOptions_Left"></a> Left
+
+Left margin, accepts values labeled with units.
+
+```csharp
+public string? Left { get; set; }
 ```
 
 #### Property Value
@@ -56,8 +72,32 @@ public string? Left { get; set; }
 
 ### <a id="Markdown2Pdf_Options_MarginOptions_Right"></a> Right
 
+Right margin, accepts values labeled with units.
+
 ```csharp
 public string? Right { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
+### <a id="Markdown2Pdf_Options_MarginOptions_Right"></a> Right
+
+```csharp
+public string? Right { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
+### <a id="Markdown2Pdf_Options_MarginOptions_Top"></a> Top
+
+Top margin, accepts values labeled with units.
+
+```csharp
+public string? Top { get; set; }
 ```
 
 #### Property Value

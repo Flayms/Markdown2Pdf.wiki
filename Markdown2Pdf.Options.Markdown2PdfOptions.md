@@ -16,21 +16,13 @@ public class Markdown2PdfOptions
 
 #### Inherited Members
 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
 [object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
 [object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone), 
-[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
-[object.Equals\(object?\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
-[object.Equals\(object?, object?\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
-[object.ReferenceEquals\(object?, object?\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
-[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode)
-
-## Constructors
-
-### <a id="Markdown2Pdf_Options_Markdown2PdfOptions__ctor"></a> Markdown2PdfOptions\(\)
-
-```csharp
-public Markdown2PdfOptions()
-```
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring)
 
 ## Properties
 
@@ -46,9 +38,21 @@ public string? ChromePath { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
+### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ChromePath"></a> ChromePath
+
+Path to chrome or chromium executable or self-downloads it if <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.
+
+```csharp
+public string? ChromePath { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_CodeHighlightTheme"></a> CodeHighlightTheme
 
-The theme to use for highlighting code blocks. Default: <xref href="Markdown2Pdf.Options.CodeHighlightTheme.Github" data-throw-if-not-resolved="false"></xref>.
+The theme to use for highlighting code blocks. Default: Github.
 
 ```csharp
 public CodeHighlightTheme CodeHighlightTheme { get; set; }
@@ -107,6 +111,18 @@ public string? FooterHtml { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
+### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_FooterUrl"></a> FooterUrl
+
+Path to an html-file to use as the document-footer.
+
+```csharp
+public string? FooterUrl { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Format"></a> Format
 
 The paper format for the PDF.
@@ -125,6 +141,18 @@ An html string to use as the document-header.
 
 ```csharp
 public string? HeaderHtml { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
+### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_HeaderUrl"></a> HeaderUrl
+
+Path to an html-file to use as the document-header.
+
+```csharp
+public string? HeaderUrl { get; set; }
 ```
 
 #### Property Value
@@ -155,6 +183,30 @@ public bool KeepHtml { get; set; }
 
  [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
+### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_KeepHtml"></a> KeepHtml
+
+<a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> if the created html should not be deleted.
+
+```csharp
+public bool KeepHtml { get; set; }
+```
+
+#### Property Value
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_MarginOptions"></a> MarginOptions
+
+Css-margins for the sides of the document.
+
+```csharp
+public MarginOptions? MarginOptions { get; set; }
+```
+
+#### Property Value
+
+ [MarginOptions](Markdown2Pdf.Options.MarginOptions)?
+
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_MarginOptions"></a> MarginOptions
 
 Css-margins for the sides of the document.
@@ -169,7 +221,19 @@ public MarginOptions? MarginOptions { get; set; }
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ModuleOptions"></a> ModuleOptions
 
-Options that decide from where to load additional modules. Default: <xref href="Markdown2Pdf.Options.ModuleOptions.Remote" data-throw-if-not-resolved="false"></xref>.
+Options that decide from where to load additional modules. Default: Remote.
+
+```csharp
+public ModuleOptions ModuleOptions { get; set; }
+```
+
+#### Property Value
+
+ [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
+
+### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ModuleOptions"></a> ModuleOptions
+
+Options that decide from where to load additional modules. Default: Remote.
 
 ```csharp
 public ModuleOptions ModuleOptions { get; set; }
@@ -180,6 +244,8 @@ public ModuleOptions ModuleOptions { get; set; }
  [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Scale"></a> Scale
+
+Scale of the webpage rendering. Defaults to <code>1</code>. Scale amount must be between 0.1 and 2.
 
 ```csharp
 public decimal Scale { get; set; }
@@ -204,7 +270,7 @@ public TableOfContentsOptions? TableOfContents { get; set; }
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Theme"></a> Theme
 
-The styling to apply to the document. Default: <xref href="Markdown2Pdf.Options.Theme.Github" data-throw-if-not-resolved="false"></xref>.
+The styling to apply to the document. Default: Github.
 
 ```csharp
 public Theme Theme { get; set; }

@@ -16,21 +16,13 @@ public abstract class Theme
 
 #### Inherited Members
 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
 [object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
 [object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone), 
-[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
-[object.Equals\(object?\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
-[object.Equals\(object?, object?\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
-[object.ReferenceEquals\(object?, object?\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
-[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode)
-
-## Constructors
-
-### <a id="Markdown2Pdf_Options_Theme__ctor"></a> Theme\(\)
-
-```csharp
-protected Theme()
-```
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring)
 
 ## Properties
 
@@ -48,8 +40,8 @@ public static Theme Github { get; }
 
 #### Remarks
 
-If the option <xref href="Markdown2Pdf.Options.ModuleOptions.FromLocalPath(System.String)" data-throw-if-not-resolved="false"></xref> is being used, 
-            the npm-package <code>github-markdown-css</code> needs to be installed in the corresponding location.
+If the option FromLocalPath(System.String)" data-throw-if-not-resolved="false"></xref> is being used, 
+    the npm-package <code>github-markdown-css</code> needs to be installed in the corresponding location.
 
 ### <a id="Markdown2Pdf_Options_Theme_Latex"></a> Latex
 
@@ -65,8 +57,8 @@ public static Theme Latex { get; }
 
 #### Remarks
 
-If the option <xref href="Markdown2Pdf.Options.ModuleOptions.FromLocalPath(System.String)" data-throw-if-not-resolved="false"></xref> is being used, 
-            the npm-package <code>latex.css</code> needs to be installed in the corresponding location.
+If the option FromLocalPath(System.String)" data-throw-if-not-resolved="false"></xref> is being used, 
+    the npm-package <code>latex.css</code> needs to be installed in the corresponding location.
 
 ### <a id="Markdown2Pdf_Options_Theme_None"></a> None
 

@@ -5,6 +5,12 @@
   - name: Classes
   - name: Markdown2PdfConverter
     href: Markdown2Pdf.Markdown2PdfConverter.md
+- name: Markdown2Pdf.Helper
+  href: Markdown2Pdf.Helper.md
+  items:
+  - name: Classes
+  - name: CommandLineHelper
+    href: Markdown2Pdf.Helper.CommandLineHelper.md
 - name: Markdown2Pdf.Options
   href: Markdown2Pdf.Options.md
   items:
