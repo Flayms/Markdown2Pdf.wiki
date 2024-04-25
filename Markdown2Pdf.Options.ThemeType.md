@@ -11,10 +11,10 @@ public enum ThemeType
 
 ## Fields
 
+`None = 0` 
+
 `Github = 1` 
 
 `Latex = 2` 
-
-`None = 0` 
 
 

@@ -29,6 +29,7 @@ public class Markdown2PdfOptions
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ChromePath"></a> ChromePath
 
 Path to chrome or chromium executable. If set to <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> downloads chromium by itself.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.</returns>
 
 ```csharp
 public string? ChromePath { get; set; }
@@ -40,7 +41,8 @@ public string? ChromePath { get; set; }
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_CodeHighlightTheme"></a> CodeHighlightTheme
 
-The theme to use for highlighting code blocks. Default: Github.
+The theme to use for highlighting code blocks.
+<returns>Default: Github.</returns>
 
 ```csharp
 public CodeHighlightTheme CodeHighlightTheme { get; set; }
@@ -52,8 +54,9 @@ public CodeHighlightTheme CodeHighlightTheme { get; set; }
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_CustomHeadContent"></a> CustomHeadContent
 
-A <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/reference-types">string</a> containing any content valid inside a html <code>&lt;head&gt;</code> 
+A <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/reference-types">string</a> containing any content valid inside a HTML <code>&lt;head&gt;</code> 
 to apply extra scripting / styling to the document.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.</returns>
 
 ```csharp
 public string? CustomHeadContent { get; set; }
@@ -63,9 +66,19 @@ public string? CustomHeadContent { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
+#### Examples
+
+Example adding PDF pagebreaks:
+
+```csharp
+options.CustomHeadContent = "h1, h2, h3 { page-break-before: always; }";
+```
+
+
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_DocumentTitle"></a> DocumentTitle
 
 The title of this document. Can be injected into the header / footer by adding the class <code>document-title</code> to the element.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.</returns>
 
 ```csharp
 public string? DocumentTitle { get; set; }
@@ -78,6 +91,7 @@ public string? DocumentTitle { get; set; }
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_EnableAutoLanguageDetection"></a> EnableAutoLanguageDetection
 
 Auto detect the language for code blocks without specfied language.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.</returns>
 
 ```csharp
 public bool EnableAutoLanguageDetection { get; set; }
@@ -89,7 +103,8 @@ public bool EnableAutoLanguageDetection { get; set; }
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_FooterHtml"></a> FooterHtml
 
-An html string to use as the document-footer.
+An HTML string to use as the document-header.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.</returns>
 
 ```csharp
 public string? FooterHtml { get; set; }
@@ -99,9 +114,15 @@ public string? FooterHtml { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
+#### Remarks
+
+Html-elements with the classes <code>date</code>, <code>title</code>, <code>document-title</code>, <code>url</code>, <code>pageNumber</code> will get their content replaced based on the information.
+Note that <code>document-title</code> can be set with the option DocumentTitle.
+
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Format"></a> Format
 
 The paper format for the PDF.
+<returns>Default: A4.</returns>
 
 ```csharp
 public PaperFormat Format { get; set; }
@@ -113,7 +134,8 @@ public PaperFormat Format { get; set; }
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_HeaderHtml"></a> HeaderHtml
 
-An html string to use as the document-header.
+An HTML string to use as the document-header.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.</returns>
 
 ```csharp
 public string? HeaderHtml { get; set; }
@@ -123,9 +145,15 @@ public string? HeaderHtml { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)?
 
+#### Remarks
+
+Html-elements with the classes <code>date</code>, <code>title</code>, <code>document-title</code>, <code>url</code>, <code>pageNumber</code> will get their content replaced based on the information.
+Note that <code>document-title</code> can be set with the option DocumentTitle.
+
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_IsLandscape"></a> IsLandscape
 
-Paper orientation. Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.
+Paper orientation.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.</returns>
 
 ```csharp
 public bool IsLandscape { get; set; }
@@ -137,7 +165,8 @@ public bool IsLandscape { get; set; }
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_KeepHtml"></a> KeepHtml
 
-Doesn't delete the html-file used for generating the PDF if set to <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a>. Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.
+Doesn't delete the HTML-file used for generating the PDF if set to <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a>.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.</returns>
 
 ```csharp
 public bool KeepHtml { get; set; }
@@ -150,6 +179,7 @@ public bool KeepHtml { get; set; }
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_MarginOptions"></a> MarginOptions
 
 Css-margins for the sides of the document.
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.</returns>
 
 ```csharp
 public MarginOptions? MarginOptions { get; set; }
@@ -161,7 +191,8 @@ public MarginOptions? MarginOptions { get; set; }
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ModuleOptions"></a> ModuleOptions
 
-Options that decide from where to load additional modules. Default: Remote.
+Options that decide from where to load additional modules.
+<returns>Default: Remote.</returns>
 
 ```csharp
 public ModuleOptions ModuleOptions { get; set; }
@@ -186,7 +217,33 @@ public decimal Scale { get; set; }
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_TableOfContents"></a> TableOfContents
 
 Options to create a Table of Contents for the PDF, generated from all headers. 
-The TOC will be inserted into all <code>[TOC]</code>, <code>[[_TOC_]]</code> or <code>&lt;!-- toc --&gt;</code> comments within the markdown document.
+The TOC will be inserted into all <code>[TOC]</code>, <code>[[_TOC_]]</code> or <code>&lt;!-- toc --&gt;</code> comments within the markdown document.<br /><example>
+Example Markdown document with a TOC:
+
+```markdown
+# My Document
+[TOC]
+...
+```
+</example><example></example>
+Example creating a TOC:
+
+```csharp
+options.TableOfContents = new TableOfContentsOptions {
+ListStyle = ListStyle.Decimal,
+
+// Include all heading levels from 2 to 4.
+MinDepthLevel = 2,
+MaxDepthLevel = 4
+};
+```
+<example>
+A header can be omitted from the toc by ending it with <code>&lt;!-- omit from toc --&gt;</code>:
+
+```markdown
+## This header won't be displayed in the TOC &lt;!-- omit from toc --&gt;
+```
+</example>
 
 ```csharp
 public TableOfContentsOptions? TableOfContents { get; set; }
@@ -195,6 +252,10 @@ public TableOfContentsOptions? TableOfContents { get; set; }
 #### Property Value
 
  [TableOfContentsOptions](Markdown2Pdf.Options.TableOfContentsOptions)?
+
+#### Remarks
+
+The TOC gets generated within a <code>&lt;nav class="table-of-contents"&gt;</code>. This can be used to apply extra custom styles.
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Theme"></a> Theme
 

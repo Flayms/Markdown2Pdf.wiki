@@ -21,7 +21,33 @@ Options for the page numbers in the Table of Contents.
  [TableOfContentsOptions](Markdown2Pdf.Options.TableOfContentsOptions)
 
 Options to create a Table of Contents for the PDF, generated from all headers. 
-The TOC will be inserted into all <code>[TOC]</code>, <code>[[_TOC_]]</code> or <code>&lt;!-- toc --&gt;</code> comments within the markdown document.
+The TOC will be inserted into all <code>[TOC]</code>, <code>[[_TOC_]]</code> or <code>&lt;!-- toc --&gt;</code> comments within the markdown document.<br /><example>
+Example Markdown document with a TOC:
+
+```markdown
+# My Document
+[TOC]
+...
+```
+</example><example></example>
+Example creating a TOC:
+
+```csharp
+options.TableOfContents = new TableOfContentsOptions {
+ListStyle = ListStyle.Decimal,
+
+// Include all heading levels from 2 to 4.
+MinDepthLevel = 2,
+MaxDepthLevel = 4
+};
+```
+<example>
+A header can be omitted from the toc by ending it with <code>&lt;!-- omit from toc --&gt;</code>:
+
+```markdown
+## This header won't be displayed in the TOC &lt;!-- omit from toc --&gt;
+```
+</example>
 
  [Theme](Markdown2Pdf.Options.Theme)
 

@@ -40,8 +40,8 @@ public static Theme Github { get; }
 
 #### Remarks
 
-If the option FromLocalPath(System.String)" data-throw-if-not-resolved="false"></xref> is being used, 
-    the npm-package <code>github-markdown-css</code> needs to be installed in the corresponding location.
+If the option String) is being used, 
+    the <i>npm</i>-package <code>github-markdown-css</code> needs to be installed in the corresponding location.
 
 ### <a id="Markdown2Pdf_Options_Theme_Latex"></a> Latex
 
@@ -57,8 +57,8 @@ public static Theme Latex { get; }
 
 #### Remarks
 
-If the option FromLocalPath(System.String)" data-throw-if-not-resolved="false"></xref> is being used, 
-    the npm-package <code>latex.css</code> needs to be installed in the corresponding location.
+If the option String) is being used, 
+    the <i>npm</i>-package <code>latex.css</code> needs to be installed in the corresponding location.
 
 ### <a id="Markdown2Pdf_Options_Theme_None"></a> None
 

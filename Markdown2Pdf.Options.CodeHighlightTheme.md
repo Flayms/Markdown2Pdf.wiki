@@ -18,6 +18,10 @@ public readonly struct CodeHighlightTheme
 [object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
 [object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring)
 
+## Remarks
+
+To view the css of all the themes visit <a href="https://github.com/highlightjs/highlight.js/tree/main/src/styles">highlight.js/src/styles</a>.
+
 ## Properties
 
 ### <a id="Markdown2Pdf_Options_CodeHighlightTheme_A11yDark"></a> A11yDark

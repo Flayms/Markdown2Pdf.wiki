@@ -24,21 +24,9 @@ public class ModuleOptions
 [object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
 [object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring)
 
-## Constructors
+## Remarks
 
-### <a id="Markdown2Pdf_Options_ModuleOptions__ctor_Markdown2Pdf_Options_ModuleLocation_"></a> ModuleOptions\(ModuleLocation\)
-
-Creates a new instance of ModuleOptions.
-
-```csharp
-protected ModuleOptions(ModuleLocation moduleLocation)
-```
-
-#### Parameters
-
-`moduleLocation` [ModuleLocation](Markdown2Pdf.Options.ModuleLocation)
-
-Location from where to load the modules.
+For the option String) the <i>npm</i> packages specified in the <i>README</i> need to be installed.
 
 ## Properties
 
@@ -56,7 +44,7 @@ public ModuleLocation ModuleLocation { get; }
 
 ### <a id="Markdown2Pdf_Options_ModuleOptions_None"></a> None
 
-Don't load any additional modules.
+Don't load any additional modules. With this only basic markdown features are enabled.
 
 ```csharp
 public static ModuleOptions None { get; }
@@ -68,7 +56,7 @@ public static ModuleOptions None { get; }
 
 ### <a id="Markdown2Pdf_Options_ModuleOptions_Remote"></a> Remote
 
-Loads the node_modules over remote http-requests.
+Loads the <i>node_modules</i> over a CDN e.g. <a href="https://cdn.jsdelivr.net">https://cdn.jsdelivr.net</a>.
 
 ```csharp
 public static ModuleOptions Remote { get; }
@@ -86,7 +74,7 @@ This option requires an internet connection.
 
 ### <a id="Markdown2Pdf_Options_ModuleOptions_FromLocalPath_System_String_"></a> FromLocalPath\(string\)
 
-Loads the node_modules from the given (local) npm directory.
+Loads the <i>node_modules</i> from the given (local) <i>npm</i> directory.
 
 ```csharp
 public static ModuleOptions FromLocalPath(string modulePath)
@@ -96,10 +84,24 @@ public static ModuleOptions FromLocalPath(string modulePath)
 
 `modulePath` [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-The path to the node_module directory.
+The path to the <i>node_module</i> directory.
 
 #### Returns
 
  [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
+
+#### Remarks
+
+For this to work, following <i>npm</i> packages need to be installed:
+
+```bash
+npm i mathjax@3
+npm i mermaid@10
+npm i font-awesome
+npm i @highlightjs/cdn-assets@11
+npm i github-markdown-css
+npm i latex.css
+```
+
 
 

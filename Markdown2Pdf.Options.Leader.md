@@ -11,27 +11,51 @@ public enum Leader
 
 ## Fields
 
-`Dashes = 3` 
+`None = 0` 
 
-Use dashes for the leader.
+No leader.
+<example>
+         
+```text
+My Heading           1
+```
+</example>
 
 
 
 `Dots = 1` 
 
 Use dots for the leader.
-
-
-
-`None = 0` 
-
-No leader.
+<example>
+         
+```text
+My Heading ......... 1
+```
+</example>
 
 
 
 `Underline = 2` 
 
 Use an underline for the leader.
+<example>
+         
+```text
+My Heading _________ 1
+```
+</example>
+
+
+
+`Dashes = 3` 
+
+Use dashes for the leader.
+<example>
+         
+```text
+My Heading --------- 1
+```
+</example>
 
 
 

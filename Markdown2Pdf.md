@@ -8,6 +8,6 @@
 
  [Markdown2PdfConverter](Markdown2Pdf.Markdown2PdfConverter)
 
-Use this to parse markdown to PDF.
+The main <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/class">class</a> for converting markdown to PDF.<br />
 
 
