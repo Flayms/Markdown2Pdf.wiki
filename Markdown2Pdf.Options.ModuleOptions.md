@@ -26,7 +26,7 @@ public class ModuleOptions
 
 ## Remarks
 
-For the option String) the <i>npm</i> packages specified in the <i>README</i> need to be installed.
+For the option `String)` the <i>npm</i> packages specified in the <i>README</i> need to be installed.
 
 ## Properties
 

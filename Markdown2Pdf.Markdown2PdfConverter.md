@@ -34,7 +34,7 @@ var converter = new Markdown2PdfConverter();
 var resultPath = await converter.Convert("README.md");
 ```
 
-To further specify the conversion process, Markdown2PdfOptions can be passed to the converter.
+To further specify the conversion process, `Markdown2PdfOptions` can be passed to the converter.
 
 ```csharp
 var options = new Markdown2PdfOptions {
@@ -50,7 +50,7 @@ var converter = new Markdown2PdfConverter(options);
 
 ### <a id="Markdown2Pdf_Markdown2PdfConverter__ctor_Markdown2Pdf_Options_Markdown2PdfOptions_"></a> Markdown2PdfConverter\(Markdown2PdfOptions?\)
 
-Instantiates a new Markdown2PdfConverter.
+Instantiates a new `Markdown2PdfConverter`.
 
 ```csharp
 public Markdown2PdfConverter(Markdown2PdfOptions? options = null)
@@ -94,7 +94,7 @@ public Markdown2PdfOptions Options { get; }
 
 #### Remarks
 
-Can be set with the constructor Markdown2PdfOptions).
+Can be set with the constructor `Markdown2PdfOptions)`.
 
 ### <a id="Markdown2Pdf_Markdown2PdfConverter_OutputFileName"></a> OutputFileName
 
@@ -122,7 +122,7 @@ public Task<FileInfo> Convert(FileInfo markdownFile)
 
 `markdownFile` [FileInfo](https://learn.microsoft.com/dotnet/api/system.io.fileinfo)
 
-FileInfo containing the markdown.
+`FileInfo` containing the markdown.
 
 #### Returns
 
@@ -146,11 +146,11 @@ public Task Convert(FileInfo markdownFile, FileInfo outputFile)
 
 `markdownFile` [FileInfo](https://learn.microsoft.com/dotnet/api/system.io.fileinfo)
 
-FileInfo containing the markdown.
+`FileInfo` containing the markdown.
 
 `outputFile` [FileInfo](https://learn.microsoft.com/dotnet/api/system.io.fileinfo)
 
-FileInfo for saving the generated PDF.
+`FileInfo` for saving the generated PDF.
 
 #### Returns
 

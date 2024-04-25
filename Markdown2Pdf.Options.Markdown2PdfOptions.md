@@ -42,7 +42,7 @@ public string? ChromePath { get; set; }
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_CodeHighlightTheme"></a> CodeHighlightTheme
 
 The theme to use for highlighting code blocks.
-<returns>Default: Github.</returns>
+<returns>Default: `Github`.</returns>
 
 ```csharp
 public CodeHighlightTheme CodeHighlightTheme { get; set; }
@@ -117,12 +117,12 @@ public string? FooterHtml { get; set; }
 #### Remarks
 
 Html-elements with the classes <code>date</code>, <code>title</code>, <code>document-title</code>, <code>url</code>, <code>pageNumber</code> will get their content replaced based on the information.
-Note that <code>document-title</code> can be set with the option DocumentTitle.
+Note that <code>document-title</code> can be set with the option `DocumentTitle`.
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Format"></a> Format
 
 The paper format for the PDF.
-<returns>Default: A4.</returns>
+<returns>Default: `A4`.</returns>
 
 ```csharp
 public PaperFormat Format { get; set; }
@@ -148,7 +148,7 @@ public string? HeaderHtml { get; set; }
 #### Remarks
 
 Html-elements with the classes <code>date</code>, <code>title</code>, <code>document-title</code>, <code>url</code>, <code>pageNumber</code> will get their content replaced based on the information.
-Note that <code>document-title</code> can be set with the option DocumentTitle.
+Note that <code>document-title</code> can be set with the option `DocumentTitle`.
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_IsLandscape"></a> IsLandscape
 
@@ -192,7 +192,7 @@ public MarginOptions? MarginOptions { get; set; }
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ModuleOptions"></a> ModuleOptions
 
 Options that decide from where to load additional modules.
-<returns>Default: Remote.</returns>
+<returns>Default: `Remote`.</returns>
 
 ```csharp
 public ModuleOptions ModuleOptions { get; set; }
@@ -259,7 +259,7 @@ The TOC gets generated within a <code>&lt;nav class="table-of-contents"&gt;</cod
 
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_Theme"></a> Theme
 
-The styling to apply to the document. Default: Github.
+The styling to apply to the document. Default: `Github`.
 
 ```csharp
 public Theme Theme { get; set; }
