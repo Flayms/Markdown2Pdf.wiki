@@ -189,6 +189,23 @@ public MarginOptions? MarginOptions { get; set; }
 
  [MarginOptions](Markdown2Pdf.Options.MarginOptions)?
 
+### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_MetadataTitle"></a> MetadataTitle
+
+The title in the metadata (PDF properties).
+<returns>Default: <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.</returns>
+
+```csharp
+public string? MetadataTitle { get; set; }
+```
+
+#### Property Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)?
+
+#### Remarks
+
+If not set, first `DocumentTitle` and then the Output-Filename are used as fallback values.
+
 ### <a id="Markdown2Pdf_Options_Markdown2PdfOptions_ModuleOptions"></a> ModuleOptions
 
 Options that decide from where to load additional modules.
