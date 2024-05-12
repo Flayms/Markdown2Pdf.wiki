@@ -252,4 +252,130 @@ File path for saving the PDF to.
 
  [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
+### <a id="Markdown2Pdf_Markdown2PdfConverter_CreateWithInlineOptionsFromFile_System_String_"></a> CreateWithInlineOptionsFromFile\(string\)
+
+Instantiates a new `Markdown2PdfConverter`. 
+The `Markdown2PdfOptions` are loaded from a <i>YAML front matter block</i> 
+at the start of the given markdown document.
+
+```csharp
+public static Markdown2PdfConverter CreateWithInlineOptionsFromFile(string markdownFilePath)
+```
+
+#### Parameters
+
+`markdownFilePath` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Path to the markdown file containing the <i>YAML front matter</i>.
+
+#### Returns
+
+ [Markdown2PdfConverter](Markdown2Pdf.Markdown2PdfConverter)
+
+The new `Markdown2PdfConverter`.
+
+#### Examples
+
+Use this at the beginning of the markdown file:
+
+```markdown
+---
+document-title: myDocumentTitle
+metadata-title: myMetadataTitle
+module-options: Remote # or None or path to node_module directory
+theme: Github # or Latex or None or path to css file
+code-highlight-theme: Github
+enable-auto-language-detection: true
+header-html: "&lt;div class='document-title' style='background-color: #5eafed; width: 100%; padding: 5px'&gt;&lt;/div&gt;"
+# footer-html: "&lt;div&gt;hello world&lt;/div&gt;"
+# custom-head-content: "&lt;style&gt;h2 { page-break-before: always; }&lt;/style&gt;"
+# chrome-path: "C:\Program Files\Google\Chrome\Application\chrome.exe"
+keep-html: false
+margin-options:
+  top: 80px
+  bottom: 50px
+  left: 50px
+  right: 50px
+is-landscape: false
+format: A4
+scale: 1
+table-of-contents:
+  list-style: decimal
+  min-depth-level: 2
+  max-depth-level: 6
+  page-number-options:
+    tab-leader: dots
+---
+
+# Here the normal markdown content starts
+```
+
+
+#### Remarks
+
+Instead of three dashes (---) an HTML comment (&lt;!-- --&gt;) can also be used to wrap the YAML.
+
+### <a id="Markdown2Pdf_Markdown2PdfConverter_CreateWithInlineOptionsFromFile_System_IO_FileInfo_"></a> CreateWithInlineOptionsFromFile\(FileInfo\)
+
+Instantiates a new `Markdown2PdfConverter`. 
+The `Markdown2PdfOptions` are loaded from a <i>YAML front matter block</i> 
+at the start of the given markdown document.
+
+```csharp
+public static Markdown2PdfConverter CreateWithInlineOptionsFromFile(FileInfo markdownFile)
+```
+
+#### Parameters
+
+`markdownFile` [FileInfo](https://learn.microsoft.com/dotnet/api/system.io.fileinfo)
+
+Markdown file containing the <i>YAML front matter</i>.
+
+#### Returns
+
+ [Markdown2PdfConverter](Markdown2Pdf.Markdown2PdfConverter)
+
+The new `Markdown2PdfConverter`.
+
+#### Examples
+
+Use this at the beginning of the markdown file:
+
+```markdown
+---
+document-title: myDocumentTitle
+metadata-title: myMetadataTitle
+module-options: Remote # or None or path to node_module directory
+theme: Github # or Latex or None or path to css file
+code-highlight-theme: Github
+enable-auto-language-detection: true
+header-html: "&lt;div class='document-title' style='background-color: #5eafed; width: 100%; padding: 5px'&gt;&lt;/div&gt;"
+# footer-html: "&lt;div&gt;hello world&lt;/div&gt;"
+# custom-head-content: "&lt;style&gt;h2 { page-break-before: always; }&lt;/style&gt;"
+# chrome-path: "C:\Program Files\Google\Chrome\Application\chrome.exe"
+keep-html: false
+margin-options:
+  top: 80px
+  bottom: 50px
+  left: 50px
+  right: 50px
+is-landscape: false
+format: A4
+scale: 1
+table-of-contents:
+  list-style: decimal
+  min-depth-level: 2
+  max-depth-level: 6
+  page-number-options:
+    tab-leader: dots
+---
+
+# Here the normal markdown content starts
+```
+
+
+#### Remarks
+
+Instead of three dashes (---) an HTML comment (&lt;!-- --&gt;) can also be used to wrap the YAML.
+
 

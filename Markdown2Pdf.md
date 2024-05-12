@@ -4,6 +4,8 @@
 
  [Markdown2Pdf.Options](Markdown2Pdf.Options)
 
+ [Markdown2Pdf.Services](Markdown2Pdf.Services)
+
 ### Classes
 
  [Markdown2PdfConverter](Markdown2Pdf.Markdown2PdfConverter)

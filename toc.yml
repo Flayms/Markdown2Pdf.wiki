@@ -33,3 +33,9 @@
     href: Markdown2Pdf.Options.ModuleLocation.md
   - name: ThemeType
     href: Markdown2Pdf.Options.ThemeType.md
+- name: Markdown2Pdf.Services
+  href: Markdown2Pdf.Services.md
+  items:
+  - name: Classes
+  - name: PropertyService
+    href: Markdown2Pdf.Services.PropertyService.md
