@@ -14,6 +14,10 @@ public abstract class Theme
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
 [Theme](Markdown2Pdf.Options.Theme)
 
+#### Derived
+
+[CustomTheme](Markdown2Pdf.Options.CustomTheme)
+
 #### Inherited Members
 
 [object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 

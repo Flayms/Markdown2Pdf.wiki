@@ -5,18 +5,33 @@
   - name: Classes
   - name: Markdown2PdfConverter
     href: Markdown2Pdf.Markdown2PdfConverter.md
+  - name: MarkdownArgs
+    href: Markdown2Pdf.MarkdownArgs.md
+  - name: PdfArgs
+    href: Markdown2Pdf.PdfArgs.md
+  - name: TemplateModelArgs
+    href: Markdown2Pdf.TemplateModelArgs.md
+  - name: Interfaces
+  - name: IConvertionEvents
+    href: Markdown2Pdf.IConvertionEvents.md
 - name: Markdown2Pdf.Options
   href: Markdown2Pdf.Options.md
   items:
   - name: Classes
+  - name: CustomTheme
+    href: Markdown2Pdf.Options.CustomTheme.md
   - name: MarginOptions
     href: Markdown2Pdf.Options.MarginOptions.md
   - name: Markdown2PdfOptions
     href: Markdown2Pdf.Options.Markdown2PdfOptions.md
   - name: ModuleOptions
     href: Markdown2Pdf.Options.ModuleOptions.md
+  - name: NodeModuleOptions
+    href: Markdown2Pdf.Options.NodeModuleOptions.md
   - name: PageNumberOptions
     href: Markdown2Pdf.Options.PageNumberOptions.md
+  - name: SerializableOptions
+    href: Markdown2Pdf.Options.SerializableOptions.md
   - name: TableOfContentsOptions
     href: Markdown2Pdf.Options.TableOfContentsOptions.md
   - name: Theme
@@ -37,5 +52,11 @@
   href: Markdown2Pdf.Services.md
   items:
   - name: Classes
+  - name: EmbeddedResourceService
+    href: Markdown2Pdf.Services.EmbeddedResourceService.md
+  - name: InlineOptionsParser
+    href: Markdown2Pdf.Services.InlineOptionsParser.md
   - name: PropertyService
     href: Markdown2Pdf.Services.PropertyService.md
+  - name: TemplateFiller
+    href: Markdown2Pdf.Services.TemplateFiller.md

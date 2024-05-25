@@ -14,6 +14,10 @@ public class ModuleOptions
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
 [ModuleOptions](Markdown2Pdf.Options.ModuleOptions)
 
+#### Derived
+
+[NodeModuleOptions](Markdown2Pdf.Options.NodeModuleOptions)
+
 #### Inherited Members
 
 [object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 

@@ -2,6 +2,10 @@
 
 ### Classes
 
+ [CustomTheme](Markdown2Pdf.Options.CustomTheme)
+
+A theme from a CSS file.
+
  [MarginOptions](Markdown2Pdf.Options.MarginOptions)
 
 Margin values with units.
@@ -14,9 +18,17 @@ All the options for the conversion.
 
 Options that decide from where to load additional modules.
 
+ [NodeModuleOptions](Markdown2Pdf.Options.NodeModuleOptions)
+
+Load modules from a local <i>node_module</i> directory.
+
  [PageNumberOptions](Markdown2Pdf.Options.PageNumberOptions)
 
 Options for the page numbers in the Table of Contents.
+
+ [SerializableOptions](Markdown2Pdf.Options.SerializableOptions)
+
+The `Markdown2PdfOptions` in a serializable format.
 
  [TableOfContentsOptions](Markdown2Pdf.Options.TableOfContentsOptions)
 
