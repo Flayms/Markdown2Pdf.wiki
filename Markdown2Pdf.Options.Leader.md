@@ -15,10 +15,12 @@ public enum Leader
 
 No leader.
 <example>
-         
+
+
 ```text
 My Heading           1
 ```
+
 </example>
 
 
@@ -27,10 +29,12 @@ My Heading           1
 
 Use dots for the leader.
 <example>
-         
+
+
 ```text
 My Heading ......... 1
 ```
+
 </example>
 
 
@@ -39,10 +43,12 @@ My Heading ......... 1
 
 Use an underline for the leader.
 <example>
-         
+
+
 ```text
 My Heading _________ 1
 ```
+
 </example>
 
 
@@ -51,10 +57,12 @@ My Heading _________ 1
 
 Use dashes for the leader.
 <example>
-         
+
+
 ```text
 My Heading --------- 1
 ```
+
 </example>
 
 

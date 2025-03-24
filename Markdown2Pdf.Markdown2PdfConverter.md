@@ -114,7 +114,7 @@ public string? OutputFileName { get; }
 
 ### <a id="Markdown2Pdf_Markdown2PdfConverter_PipelineBuilder"></a> PipelineBuilder
 
-The <a href="https://github.com/xoofx/markdig">Markdig</a>`MarkdownPipelineBuilder` used for the markdown to HTML conversion.
+The <a href="https://github.com/xoofx/markdig">Markdig</a> `MarkdownPipelineBuilder` used for the markdown to HTML conversion.
 
 ```csharp
 public MarkdownPipelineBuilder PipelineBuilder { get; }
@@ -127,6 +127,9 @@ public MarkdownPipelineBuilder PipelineBuilder { get; }
 #### Remarks
 
 This `MarkdownPipelineBuilder` has the following extensions enabled by default:
+<br> * </br>`MarkdownPipelineBuilder)`
+<br> * </br>`MarkdownPipelineBuilder)`
+<br> * </br>`Boolean)`
 <br> * </br>`AutoLink`
 
 ## Methods

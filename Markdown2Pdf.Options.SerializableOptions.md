@@ -234,7 +234,8 @@ public decimal? Scale { get; set; }
 ### <a id="Markdown2Pdf_Options_SerializableOptions_TableOfContents"></a> TableOfContents
 
 Options to create a Table of Contents for the PDF, generated from all headers. 
-The TOC will be inserted into all <code>[TOC]</code>, <code>[[_TOC_]]</code> or <code>&lt;!-- toc --&gt;</code> comments within the markdown document.<br /><example>
+The TOC will be inserted into all <code>[TOC]</code>, <code>[[_TOC_]]</code> or <code>&lt;!-- toc --&gt;</code> comments within the markdown document.<br />
+<example>
 Example Markdown document with a TOC:
 
 ```markdown
@@ -242,7 +243,10 @@ Example Markdown document with a TOC:
 [TOC]
 ...
 ```
-</example><example></example>
+
+</example>
+<example>
+</example>
 Example creating a TOC:
 
 ```csharp
@@ -254,12 +258,14 @@ MinDepthLevel = 2,
 MaxDepthLevel = 4
 };
 ```
+
 <example>
 A header can be omitted from the toc by ending it with <code>&lt;!-- omit from toc --&gt;</code>:
 
 ```markdown
 ## This header won't be displayed in the TOC &lt;!-- omit from toc --&gt;
 ```
+
 </example>
 
 ```csharp
